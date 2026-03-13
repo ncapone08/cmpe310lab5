@@ -1,4 +1,7 @@
 # Lab 5
 ## Compile
 
-cmds go here
+gcc -O0 -S helloWorld.c
+gcc -O0 -S greeting.cpp
+
+gcc -no-pie endTask.s taskHelper.c -o run
